@@ -1,0 +1,68 @@
+
+> smart-trip-planner@1.0.0 test
+> node --test scripts/trip.test.js
+
+TAP version 13
+# Subtest: optimistic activity add and rollups
+ok 1 - optimistic activity add and rollups
+  ---
+  duration_ms: 3.19546
+  type: 'test'
+  ...
+# Subtest: 500 rollback preserves later independent change
+ok 2 - 500 rollback preserves later independent change
+  ---
+  duration_ms: 0.430645
+  type: 'test'
+  ...
+# Subtest: move, undo, redo and order
+ok 3 - move, undo, redo and order
+  ---
+  duration_ms: 1.225635
+  type: 'test'
+  ...
+# Subtest: multi-level history
+ok 4 - multi-level history
+  ---
+  duration_ms: 1.34451
+  type: 'test'
+  ...
+# Subtest: day CRUD and archived state
+ok 5 - day CRUD and archived state
+  ---
+  duration_ms: 0.289628
+  type: 'test'
+  ...
+# Subtest: conflict use server and keep local
+ok 6 - conflict use server and keep local
+  ---
+  duration_ms: 0.487657
+  type: 'test'
+  ...
+# Subtest: seed, filtering and validation
+ok 7 - seed, filtering and validation
+  ---
+  duration_ms: 2.799116
+  type: 'test'
+  ...
+# Subtest: patch round trip and structural sharing
+ok 8 - patch round trip and structural sharing
+  ---
+  duration_ms: 0.368801
+  type: 'test'
+  ...
+# Subtest: keeping local conflict restores all fields of the selected activity
+ok 9 - keeping local conflict restores all fields of the selected activity
+  ---
+  duration_ms: 0.536378
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 70.699836
